@@ -1,0 +1,47 @@
+:root {
+    --amarillo-zumatek: #ffc107;
+    --negro-suave: #222;
+}
+
+body { font-family: 'Montserrat', sans-serif; background: #f0f0f0; padding: 10px; }
+
+.cotizacion-box {
+    background: white; max-width: 800px; margin: auto; padding: 30px;
+    border-top: 12px solid var(--amarillo-zumatek);
+    box-shadow: 0 0 15px rgba(0,0,0,0.1);
+}
+
+header { display: flex; justify-content: space-between; margin-bottom: 30px; align-items: center; }
+.zumatek-brand h1 { margin: 0; font-size: 1.8rem; color: var(--negro-suave); }
+.zumatek-brand p { margin: 0; color: var(--amarillo-zumatek); font-weight: bold; font-size: 0.8rem; }
+.folio p { margin: 2px 0; font-size: 0.9rem; color: #666; }
+
+.cliente-info input {
+    display: block; width: 100%; border: none; border-bottom: 1px solid #eee;
+    margin-bottom: 15px; padding: 8px; font-size: 1rem; font-family: inherit;
+}
+
+table { width: 100%; border-collapse: collapse; margin: 25px 0; }
+th { text-align: left; padding: 10px; border-bottom: 2px solid var(--amarillo-zumatek); background: #fafafa; }
+td { padding: 8px; border-bottom: 1px solid #f0f0f0; }
+
+input { border: none; width: 100%; font-family: inherit; font-size: 0.95rem; outline: none; }
+.precio { font-weight: bold; text-align: right; }
+
+.total-area { text-align: right; margin-top: 20px; }
+.total-area h3 { border-top: 2px solid var(--negro-suave); display: inline-block; padding-top: 10px; font-size: 1.4rem; }
+
+footer { margin-top: 40px; font-size: 0.8rem; color: #777; border-top: 1px solid #eee; padding-top: 20px; }
+.nota { color: #d9534f; font-weight: bold; margin-top: 10px; }
+
+/* Botón de descarga */
+.btn-container { text-align: center; margin-top: 20px; }
+.btn-download {
+    background: var(--negro-suave); color: white; border: none; padding: 15px 30px;
+    border-radius: 50px; font-weight: bold; cursor: pointer; font-size: 1rem;
+    transition: 0.3s; box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+.btn-download:active { transform: scale(0.95); }
+
+/* Ajuste para que el input no se vea azul al clickear */
+input:focus { background: #fffde7; }

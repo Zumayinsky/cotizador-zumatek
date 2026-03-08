@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cotizador Zumatek | Irapuato</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+</head>
+<body>
+
+    <div class="cotizacion-box" id="area-pdf">
+        <header>
+            <div class="zumatek-brand">
+                <h1>ZUMATEK 🐝</h1>
+                <p>Servicios Digitales & Académicos</p>
+            </div>
+            <div class="folio">
+                <p>Fecha: <span id="fecha"></span></p>
+                <p>Irapuato, Gto.</p>
+            </div>
+        </header>
+
+        <section class="cliente-info">
+            <input type="text" placeholder="Nombre del Cliente / Estudiante" id="cliente">
+            <input type="text" placeholder="Proyecto o Materia (Ej: Cálculo Integral)" id="proyecto">
+        </section>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Descripción del Servicio</th>
+                    <th>Costo ($)</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><input type="text" placeholder="Servicio 1" value="Asesoría Académica"></td>
+                    <td><input type="number" class="precio" value="0"></td>
+                </tr>
+                <tr>
+                    <td><input type="text" placeholder="Servicio 2" value="Proyecto Digital"></td>
+                    <td><input type="number" class="precio" value="0"></td>
+                </tr>
+                <tr>
+                    <td><input type="text" placeholder="Servicio 3" value="Otros"></td>
+                    <td><input type="number" class="precio" value="0"></td>
+                </tr>
+            </tbody>
+        </table>
+
+        <div class="total-area">
+            <h3>Total: $<span id="gran-total">0</span></h3>
+        </div>
+
+        <footer>
+            <p><b>Contacto:</b> Juan Carlos Zumaya R.</p>
+            <p><b>WhatsApp:</b> 4622647020</p>
+            <p class="nota">* Se requiere el 50% de anticipo para iniciar el servicio.</p>
+        </footer>
+    </div>
+
+    <div class="btn-container">
+        <button onclick="generarPDF()" class="btn-download">Descargar Cotización PDF 📄</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
